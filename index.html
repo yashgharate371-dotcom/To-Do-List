@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header><p class="eyebrow">WEEK 02 · TASK MANAGER</p><h1>TaskFlow</h1><p>Plan your day, one task at a time.</p></header>
+    <section aria-label="Add a task" class="composer">
+      <form id="task-form"><label for="task-input">New task</label><div class="input-row"><input id="task-input" maxlength="120" placeholder="Enter a task..." required autocomplete="off"><button type="submit">Add task</button></div></form>
+    </section>
+    <section aria-label="Task list">
+      <div class="list-header"><h2>My tasks</h2><span id="count" aria-live="polite"></span></div>
+      <p id="empty">No tasks yet. Add your first task above.</p>
+      <ul id="task-list"></ul>
+    </section>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
